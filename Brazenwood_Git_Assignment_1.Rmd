@@ -1,0 +1,29 @@
+---
+title: "Assignment_1_Git"
+author: "Arian"
+date: "2025-10-15"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+
+Load the packages with the setup script
+```{r}
+source("Setup_Script.R")
+library(ggpubr)
+
+#if you ever feel useless, just remember there's ggplot1 out there somewhere!
+```
+
+load data
+```{r}
+
+data("knz_bison")
+
+```
+
+
+
